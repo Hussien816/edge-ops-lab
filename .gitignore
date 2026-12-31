@@ -1,0 +1,73 @@
+# Environment and secrets
+.env
+.env.*
+env.txt
+*.env
+*.pem
+*.key
+*.p12
+*.pfx
+credentials.json
+secrets.json
+token.json
+.dev.vars
+.dev.vars.*
+.cron87
+.links87
+.short20
+
+# Databases
+*.db
+*.db-*
+*.sqlite
+*.sqlite3
+*.sqlite*
+*.sql.gz
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+env/
+.pytest_cache/
+.coverage
+
+# Node.js and Cloudflare
+node_modules/
+.wrangler/
+dist/
+build/
+
+# Logs
+*.log
+*.log.*
+logs/
+*.jsonl
+
+# Backups
+*.zip
+*.rar
+*.7z
+*.tar
+*.gz
+*.bak
+*.bak-*
+backups/
+SW-Export/
+
+# Private business data
+products_images/
+generated_reels/
+uploads/
+inventory.xlsx
+merchant_settings.json
+shop_info.json
+10-Private/
+
+# IDE and operating system
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+desktop.ini
